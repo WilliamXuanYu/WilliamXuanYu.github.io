@@ -95,7 +95,7 @@ const content = {
         title: "CLOVER: Closed-Loop Value Estimation and Ranking for End-to-End Autonomous Driving Planning",
         type: "first",
         role: "First author",
-        venue: "Under Review",
+        venue: "ICLR'27",
         summary:
           "Closed-loop value estimation and ranking for end-to-end planning; NAVSIM leaderboard best solution (94.5 PDMS), surpassing or matching previous SOTA methods on NAVSIM v1/v2, NavHard, and nuScenes.",
         summaryHtml:
@@ -174,7 +174,7 @@ const content = {
         title: "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?",
         type: "collab",
         role: "Co-author",
-        venue: "Under Review",
+        venue: "ICLR'27",
         summary:
           "Counterfactual evaluation of driving VLA instruction following; 93.2% of successful rollouts lack a successful counterpart under an alternative feasible instruction.",
         desc:
@@ -393,7 +393,7 @@ const content = {
         title: "CLOVER: Closed-Loop Value Estimation and Ranking for End-to-End Autonomous Driving Planning",
         type: "first",
         role: "第一作者",
-        venue: "Under Review",
+        venue: "ICLR'27",
         summary:
           "面向端到端自动驾驶规划的闭环价值估计与排序框架；NAVSIM leaderboard best 方案（94.5 PDMS），在 NAVSIM v1/v2、NavHard、nuScenes 基准上超过或匹配此前 SOTA 方案。",
         summaryHtml:
@@ -472,7 +472,7 @@ const content = {
         title: "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?",
         type: "collab",
         role: "合作作者",
-        venue: "Under Review",
+        venue: "ICLR'27",
         summary:
           "面向驾驶 VLA 指令遵循能力的反事实评估；93.2% 的成功行驶在另一条可行指令下没有对应的成功结果。",
         desc:
